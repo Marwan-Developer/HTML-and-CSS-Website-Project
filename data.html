@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Data warehouses, OLTP vs OLAP and business intelligence.">
+  <meta name="keywords" content="information systems, digital firm, TPS, MIS, DSS, ESS, ERP, SCM, CRM, KMS, OLAP, OLTP">
+  <meta name="author" content="Foundations of IS - Second Year Team">
+  <title>Data and Business Intelligence | Digital Firm Hub</title>
+  <link type="text/css" rel="stylesheet" href="css/global.css" media="all">
+  <link type="text/css" rel="stylesheet" href="css/data.css" media="all">
+</head>
+<body id="top">
+  <a class="skip-link" href="#content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container brand">
+      <img src="images/logo.svg" alt="Digital Firm Hub logo: a glowing core inside a circuit ring" width="52" height="52">
+      <div><h1>Digital Firm Hub</h1><small>The Role of Information Systems in Digital Firms</small></div>
+    </div>
+  </header>
+  <nav class="main-nav" aria-label="Main navigation">
+    <ul class="container">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="concepts.html">IS Concepts</a></li>
+      <li><a href="systems.html">Types of Systems</a></li>
+      <li><a href="enterprise.html">Enterprise Apps</a></li>
+      <li><a href="data.html" class="current" aria-current="page">Data & BI</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <div class="container" id="content">
+   <main>
+    <h2>Data Warehouses and Business Intelligence</h2>
+    <section class="card">
+      <p class="lead">A <strong>data warehouse</strong> holds business information from many sources in the enterprise. A <strong>data mart</strong> is a subset of a data warehouse. <strong>Data mining</strong> is an analysis tool for discovering patterns and relationships in a data warehouse.</p>
+      <figure><img src="images/warehouse.svg" alt="Flow from OLTP systems to a data warehouse and then to OLAP analysis" width="640" height="200"><figcaption>Operational data flows into the warehouse and is analyzed with OLAP.</figcaption></figure>
+    </section>
+    <h2>OLTP vs OLAP</h2>
+    <div class="vs">
+      <div class="oltp"><h3>OLTP</h3><p>Online Transaction Processing supports day-to-day operations with many short transactions.</p></div>
+      <div class="olap"><h3>OLAP</h3><p>Online Analytical Processing supports analysis of large volumes of historical data.</p></div>
+    </div>
+    <div class="table-wrap">
+    <table>
+      <caption>OLTP compared with OLAP</caption>
+      <thead><tr><th>Feature</th><th>OLTP</th><th>OLAP</th></tr></thead>
+      <tbody>
+        <tr><td>Purpose</td><td>Run the business</td><td>Analyze the business</td></tr>
+        <tr><td>Data</td><td>Current, detailed</td><td>Historical, summarized</td></tr>
+        <tr><td>Operations</td><td>Insert, update, delete</td><td>Complex queries, mostly read</td></tr>
+        <tr><td>Users</td><td>Clerks, customers</td><td>Analysts, managers</td></tr>
+        <tr><td>Related system</td><td>TPS</td><td>DSS, ESS, BI</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <section class="card">
+      <h2>Business Intelligence (BI)</h2>
+      <ul class="bi-list">
+        <li><strong>Descriptive</strong> analytics: understand past and current performance.</li>
+        <li><strong>Predictive</strong> analytics: predict the future from historical data.</li>
+        <li><strong>Prescriptive</strong> analytics: use optimization to find the best alternative.</li>
+      </ul>
+      <p class="outline-demo">Tools covered in the course: MS Excel (what-if analysis, pivot tables, goal seek) and MS Power BI (reports and dashboards).</p>
+      <h3>Overflow demo</h3>
+      <div class="scroll-box" tabindex="0">Scrollbars always show with overflow: scroll. A data warehouse brings data from sales, finance, HR and marketing systems into one place so managers can analyze it without slowing down operational systems. This text is intentionally long so the box has to scroll.</div>
+      <p></p>
+      <div class="auto-box" tabindex="0">With overflow: auto, scrollbars appear only when the content is larger than the box. This content is long enough to overflow this small box.</div>
+      <h3>Layers</h3>
+      <div class="layer-demo" aria-hidden="true"><div class="a">z-index: 2</div><div class="b">z-index: 1</div><div class="c">z-index: 3</div></div>
+    </section>
+   </main>
+  </div>
+  <footer class="site-footer">
+    <div class="container">
+      <address>
+        <strong>Foundations of IS | Second Year</strong><br>
+        Faculty of Computers and Information, Egypt<br>
+        Email: <a href="mailto:team@digitalfirmhub.example">team@digitalfirmhub.example</a>
+      </address>
+      <p><small>&copy; <time datetime="2026">2026</time> Digital Firm Hub. Course material based on the <em>Foundations of Information Systems</em> book (2025-2026).</small></p>
+    </div>
+  </footer>
+  <a class="to-top" href="#top" title="Back to top">&uarr; Top</a>
+</body>
+</html>
