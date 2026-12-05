@@ -1,0 +1,11 @@
+/* enterprise.css : enterprise.html */
+.ent-wrap { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+.ent { background: #FFFFFF; border: 1px solid #C9D3DE; border-radius: 10px; padding: 18px 22px; position: relative; overflow: hidden; }
+.ent::before { content: attr(data-code); position: absolute; right: 10px; top: -4px; font-size: 64px; font-weight: bold; color: #E3ECF3; font-family: Georgia, serif; z-index: 0; }
+.ent > * { position: relative; z-index: 1; }
+.ent h3 { margin-top: 0; }
+.ent.erp { border-bottom: 6px solid #0B2545; } .ent.scm { border-bottom: 6px solid #0E7C74; } .ent.crm { border-bottom: 6px solid #F5A524; } .ent.kms { border-bottom: 6px solid #B34700; }
+.flow { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 18px 0; }
+.flow span { background: #0B2545; color: #fff; padding: 8px 14px; border-radius: 6px; font-weight: bold; }
+.flow span:nth-child(even) { background: transparent; color: #0B2545; font-size: 22px; padding: 0; }
+.ecom-table col.c1 { background-color: #E8F3F2; } .ecom-table col.c2 { background-color: #FFF4D6; }
